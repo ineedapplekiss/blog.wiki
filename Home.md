@@ -240,3 +240,70 @@ goLeavemesFn(e){
 }
 
 ```
+
+
+## 加入组队
+
+请求初始化数据
+
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/team/jointeam**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| team_id 		| string | yes 		| 说明   |
+| form_id 		| string | 是 		| 说明   |
+
+###### 返回值示例
+```json
+{
+  "code": 1,
+  "msg": "组队成功!",
+  "data": ""
+}
+```
+
+
+## 组队详细
+
+请求初始化数据
+
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/team/info**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| team_id 		| string | yes 		| 说明   |
+
+###### 返回值示例
+```json
+{
+  "code": 1,
+  "msg": "查询成功!",
+  "data": {
+    "user_list": [
+      {
+        "is_leader": 1,
+        "uid": 2,
+        "user_name": "队员1",
+        "avatar": "头像",
+        "add_time": "2019-04-15 10:59:19"
+      },
+      {
+        "is_leader": 0,
+        "uid": 3,
+        "user_name": "队员2",
+        "avatar": "头像2",
+        "add_time": "2019-04-15 10:58:59"
+      }
+    ],
+    "leader_succ_num": 1,
+    "beyond": "0",
+    "public_time": "2019-04-28 12:31"
+  }
+}
+```
