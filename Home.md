@@ -307,3 +307,91 @@ goLeavemesFn(e){
   }
 }
 ```
+
+## 我的奖品
+
+请求初始化数据
+
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/team/giftlist**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| 			| string | yes 		| 说明   |
+
+###### 返回值示例
+```json
+{
+  "code": 1,
+  "msg": "奖品列表!",
+  "data": [
+    {
+      "id": 1,
+      "status": 2,
+      "type": 2,
+      "name": "小鸟快检",
+      "status_text": "已发货"
+    },
+    {
+      "id": 3,
+      "status": 0,
+      "type": 3,
+      "name": "U型枕",
+      "status_text": "待领取"
+    }
+  ]
+}
+```
+
+## 领取奖品
+
+请求初始化数据
+
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/team/getgift**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| gift_id		| string | yes 		| 说明    |
+| form_id 		| string | 是 		| 说明   |
+
+###### 返回值示例
+```json
+{
+  "code": 1,
+  "msg": "成功!",
+  "data": ""
+}
+```
+
+## 下一页设置地址，领取奖品
+
+请求初始化数据
+
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/team/setaddr**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| gift_id		| string | yes 		| 说明    |
+| form_id 		| string | yes 		| 说明   |
+| username 		| string | yes 		| 说明   |
+| mobile 		| string | yes 		| 说明   |
+| province 		| string | yes 		| 说明   |
+| city 			| string | yes 		| 说明   |
+| addr 			| string | yes 		| 说明   |
+
+###### 返回值示例
+```json
+{
+  "code": 1,
+  "msg": "成功!",
+  "data": ""
+}
+```
