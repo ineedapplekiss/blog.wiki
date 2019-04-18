@@ -10,10 +10,7 @@
 | 参数名 		| 类型 	 | 是否必选 	| 说明    |
 | ------- 		| ------ | -------      | ------ |
 | code | string | 是 		| wx.login()返回值    |
-| encrypted_data | string | 是 		|    |
-| iv | string | 是 		|    |
-| raw_data | string | 是 		|    |
-| signature | string | 是 		|    |
+
 
 ###### 请求值代码示例
 ```javascript
@@ -23,11 +20,6 @@ wx.login({
         console.log(loginRes)
         
         if (loginRes.code) {
-          wx.getUserInfo({
-            withCredentials: true,
-            success: res => {
-              console.log(res);
-              //wx.setStorageSync('hasGetUserInfo', '1');
               wx.request({
                 url: 'http://tyg.com/api/wxapp/public/login',
 
@@ -35,56 +27,17 @@ wx.login({
                 header: { 'Content-Type': "application/x-www-form-urlencoded" },
                 data: {
                   code: loginRes.code,
-                  encrypted_data: res.encryptedData,
-                  iv: res.iv,
-                  raw_data: res.rawData,
-                  signature: res.signature
                 },
                 success: data => {
-                  console.log(data.data.data.token);
-                  if (data.data.code == 1) {
-
-                    wx.showToast({
-                      title: '登录成功!',
-                      icon: 'success',
-                      duration: 1000
-                    });
-                    wx.setStorageSync('user_token', data.data.data.token);
-
-
-                  }
-
+                  console.log(data);
+                  
                 },
                 complete: () => {
                   tryingLogin = false;
                 }
               });
             },
-            fail: (res) => {
-              console.log(res);
-              tryingLogin = false;
-              if (res.errMsg == "getUserInfo:cancel" || res.errMsg == "getUserInfo:fail auth deny") {
-                wx.showModal({
-                  title: '用户授权失败',
-                  showCancel: false,
-                  content: '请删除此小程序重新授权!',
-                  success: function (res) {
-                    if (res.confirm) {
-                      console.log('用户点击确定')
-                    }
-                  }
-                });
-              }
-
-            }
-          });
-
-
-        } else {
-          tryingLogin = false;
-        }
-
-      
+            
         //end
       }
     })
@@ -132,6 +85,28 @@ wx.login({
 }
 ```
 
+## 保存微信信息
+
+请求初始化数据
+
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/user/saveUserInfo**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| nickName		| string | yes 		| 说明    |
+| avatarUrl 		| string | yes 		| 说明   |
+
+###### 返回值示例
+```json
+{
+  "code": 1,
+  "msg": "成功!",
+  "data": ""
+}
+```
 
 ## 创建队伍
 
