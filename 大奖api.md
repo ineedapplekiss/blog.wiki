@@ -109,6 +109,30 @@
 
 ## 上传体验报告
 
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/save**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| report_id		| string | yes 		| 报告id    |
+| form_id 		| string | yes 		| 说明   |
+| pic_ids 		| string | yes 		| 图片id逗号拼接   |
+| score_1 		| string | yes 		| 软硬度   |
+| score_2 		| string | yes 		| 支撑性   |
+| score_3 		| string | yes 		| 舒适度   |
+| con 			| string | yes 		| 评价文案   |
+
+###### 返回值示例
+```json
+{
+  "code": 1,
+  "msg": "成功!",
+  "data": ""
+}
+```
+
 ## 转发体验报告
 
 ## 取体验报告转发模板内容
