@@ -53,6 +53,33 @@
 ```
 
 ## 支付订单
+支付订单，获取支付需要的参数
+
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/wxpay/wxpay**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| order_id		| string | yes 		| 说明    |
+| order_detail 		| string | yes 		| 订单备注   |
+
+###### 返回值示例
+```json
+{
+    "code": 1,
+    "msg": "支付",
+    "data": {
+        "appId": "wx11c680411926466d",
+        "nonceStr": "4CJNamCKPl6UUX4H",
+        "package": "prepay_id=wx22234004313308ca7fbdeb062549607014",
+        "signType": "MD5",
+        "timeStamp": "1555947604",
+        "paySign": "DFEBFCAF226256FD74C27339E70242EB"
+    }
+}
+```
 
 ## 上传图片
 填写体验报告时上传图片接口
