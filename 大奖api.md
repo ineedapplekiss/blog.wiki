@@ -1,7 +1,57 @@
 ## 床垫详情
+支付前取大奖详情，价格运费之类数据
+
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/info**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| gift_id		| string | yes 		| 说明    |
+
+###### 返回值示例
+```json
+{
+    "code": 1,
+    "msg": "查询成功!",
+    "data": {
+        "name": "传奇7号智能薄垫体验大奖",
+        "goods_price": "2999.00",
+        "freight": "0.00",
+        "price": "1499.00",
+        "order_id": 1
+    }
+}
+```
 
 ## 设置收货地址
-setaddr
+设置大奖的收货地址
+
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/setaddr**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| gift_id		| string | yes 		| 说明    |
+| form_id 		| string | yes 		| 说明   |
+| username 		| string | yes 		| 说明   |
+| mobile 		| string | yes 		| 说明   |
+| province 		| string | yes 		| 说明   |
+| city 			| string | yes 		| 说明   |
+| addr 			| string | yes 		| 说明   |
+
+###### 返回值示例
+```json
+{
+  "code": 1,
+  "msg": "设置成功!",
+  "data": ""
+}
+```
+
 ## 支付订单
 
 ## 上传图片
@@ -69,3 +119,4 @@ setaddr
   "msg": "成功!",
   "data": ""
 }
+```
