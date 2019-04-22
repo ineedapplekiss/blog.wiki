@@ -135,15 +135,115 @@
 
 ## 转发体验报告
 
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/sharereport**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| report_id		| string | yes 		| 报告id    |
+
+###### 返回值示例
+```json
+{
+    "code": 1,
+    "msg": "分享成功",
+    "data": ""
+}
+```
+
 ## 取体验报告转发模板内容
 
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/getreporttem**
+
+
+###### 返回值示例
+```json
+{
+    "code": 1,
+    "msg": "报告转发文案",
+    "data": "文案内容"
+}
+```
+
+
 ## 浏览体验报告（列表）
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/sharereport**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| report_id		| string | yes 		| 报告id    |
+
+###### 返回值示例
+```json
+{
+    "code": 1,
+    "msg": "分享成功",
+    "data": ""
+}
+```
 
 ## 浏览体验报告 （单个）
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/sharereport**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| report_id		| string | yes 		| 报告id    |
+
+###### 返回值示例
+```json
+{
+    "code": 1,
+    "msg": "分享成功",
+    "data": ""
+}
+```
 
 ## 点赞体验报告
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/sharereport**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| report_id		| string | yes 		| 报告id    |
+
+###### 返回值示例
+```json
+{
+    "code": 1,
+    "msg": "分享成功",
+    "data": ""
+}
+```
 
 ## 申请退还押金
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/sharereport**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| report_id		| string | yes 		| 报告id    |
+
+###### 返回值示例
+```json
+{
+    "code": 1,
+    "msg": "分享成功",
+    "data": ""
+}
+```
 
 ## 领取奖品
 
