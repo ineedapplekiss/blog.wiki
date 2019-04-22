@@ -55,6 +55,30 @@
 ## 支付订单
 
 ## 上传图片
+填写体验报告时上传图片接口
+本地保存 pic_id, 提交体检报告时拼接成字符串pic_ids = ”1,2,3,4,5“ 提交给接口
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/upload**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| report_id		| string | yes 		| 说明    |
+| file 			| string | yes 		| 说明   |
+
+###### 返回值示例
+```json
+{
+    "code": 1,
+    "msg": "上传成功!",
+    "data": {
+        "pic_id": 1,
+        "b_url": "http://tyg.com/upload/20190422/470631bd4c795e0ce97ba85c6543bc5c.JPG", //大图
+        "s_url": "http://tyg.com/upload/20190422/470631bd4c795e0ce97ba85c6543bc5c_s.JPG" //小图
+    }
+}
+```
 
 ## 上传体验报告
 
