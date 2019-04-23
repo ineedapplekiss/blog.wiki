@@ -171,7 +171,7 @@
 
 ## 浏览体验报告（列表）
 - 请求方式：**POST**
-- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/sharereport**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/reportlist**
 
 ###### 请求参数
 
@@ -190,7 +190,7 @@
 
 ## 浏览体验报告 （单个）
 - 请求方式：**POST**
-- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/sharereport**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/reportinfo**
 
 ###### 请求参数
 
@@ -209,19 +209,20 @@
 
 ## 点赞体验报告
 - 请求方式：**POST**
-- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/sharereport**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/zanreport**
 
 ###### 请求参数
 
 | 参数名 		| 类型 	 | 是否必选 	| 说明    |
 | ------- 		| ------ | -------      | ------ |
 | report_id		| string | yes 		| 报告id    |
+| form_id		| string | yes 		| form_id    |
 
 ###### 返回值示例
 ```json
 {
-    "code": 1,
-    "msg": "分享成功",
+    "code": 0,
+    "msg": "不可重复点赞",
     "data": ""
 }
 ```
