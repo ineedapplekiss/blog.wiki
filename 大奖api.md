@@ -202,8 +202,54 @@
 ```json
 {
     "code": 1,
-    "msg": "分享成功",
-    "data": ""
+    "msg": "报告详细信息",
+    "data": {
+        "report_info": {
+            "id": 1,
+            "team_gift_id": 7,
+            "score": {
+                "score_1": "2",//
+                "score_2": "3",
+                "score_3": "4"
+            },
+            "status": 1,
+            "con": "好好",//最上方文案
+            "zan_num": 1,
+            "zan_detail": {
+                "3": {
+                    "user_nickname": "",
+                    "avatar": ""
+                }
+            },
+            "is_zf": 1
+        },
+        "report_pic_list": [
+            {
+                "b_pic": "http://tyg.com/upload/1a7f7ec394330ded05c902911a9ab2d8",
+                "s_pic": "http://tyg.com/upload/1a7f7ec394330ded05c902911a9ab2d8"
+            },
+            {
+                "b_pic": "http://tyg.com/upload/baaf2f3cd921bf911daf9af4e0fee784",
+                "s_pic": "http://tyg.com/upload/baaf2f3cd921bf911daf9af4e0fee784"
+            },
+            {
+                "b_pic": "http://tyg.com/upload/20190422/5a174da07cb2fe9d9ed1f27da1a29414.JPG",
+                "s_pic": "http://tyg.com/data1/www/tyg.com/public/upload/20190422/5a174da07cb2fe9d9ed1f27da1a29414_b.JPG"
+            },
+            {
+                "b_pic": "http://tyg.com/upload/20190422/c8a20b6abb17613382569c6090b6b638.JPG",
+                "s_pic": "http://tyg.com/data1/www/tyg.com/public/upload/20190422/c8a20b6abb17613382569c6090b6b638_s.JPG"
+            },
+            {
+                "b_pic": "http://tyg.com/upload/20190422/f4e485286df6da7c5339a35824587c4d.JPG",
+                "s_pic": "http://tyg.com/data1/www/tyg.com/public/upload/20190422/f4e485286df6da7c5339a35824587c4d_s.JPG"
+            },
+            {
+                "b_pic": "http://tyg.com/upload/20190422/470631bd4c795e0ce97ba85c6543bc5c.JPG",
+                "s_pic": "http://tyg.com/upload/20190422/470631bd4c795e0ce97ba85c6543bc5c_s.JPG"
+            }
+        ]
+    }
 }
 ```
 
@@ -220,6 +266,12 @@
 
 ###### 返回值示例
 ```json
+{
+    "code": 1,
+    "msg": "赞成功",
+    "data": ""
+}
+
 {
     "code": 0,
     "msg": "不可重复点赞",
