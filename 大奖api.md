@@ -1,3 +1,24 @@
+## 收集form_id
+收集form_id，有机会就调用
+
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/gift/loginmission**
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| form_id 		| string | yes 		| 说明   |
+
+###### 返回值示例
+```json
+{
+  "code": 1,
+  "msg": "成功!",
+  "data": ""
+}
+```
+
 ## 床垫详情
 床垫详情页数据，可以查看各种状态
 
