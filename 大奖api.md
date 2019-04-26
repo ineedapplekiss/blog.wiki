@@ -269,7 +269,7 @@
                     }
                 },
                 "is_zf": 1,
-                "save_time": 1555948840,
+                "save_time": "1小时前",
                 "report_pic_list": [
                     {
                         "report_id": 1,
@@ -309,7 +309,7 @@
                 "status": 1,
                 "con": "好好",
                 "zan_num": 1,
-                "zan_time": "1小时前",
+                "save_time": "1小时前",
                 "zan_detail": {
                     "3": {
                         "user_nickname": "",
@@ -370,7 +370,7 @@
                     }
                 },
                 "is_zf": 1,
-                "save_time": 1555948840,
+                "save_time": "1小时前",
                 "report_pic_list": [
                     {
                         "report_id": 1,
@@ -410,7 +410,7 @@
                 "status": 1,
                 "con": "好好",
                 "zan_num": 1,
-                "zan_time": "1小时前",
+                "save_time": "1小时前",
                 "zan_detail": {
                     "3": {
                         "user_nickname": "",
@@ -459,7 +459,7 @@
             "status": 1,
             "con": "好好",
             "zan_num": 1,
-            "zan_time": "1小时前",
+            "save_time": "1小时前",
             "zan_detail": {
                 "3": {
                     "user_nickname": "",
