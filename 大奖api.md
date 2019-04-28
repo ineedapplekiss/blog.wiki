@@ -114,7 +114,9 @@
 {
   "code": 1,
   "msg": "设置成功!",
-  "data": ""
+  "data": {
+        "addr_id": "1"
+  }  
 }
 ```
 
@@ -130,6 +132,7 @@
 | ------- 		| ------ | -------      | ------ |
 | order_id		| string | yes 		| 说明    |
 | order_detail 		| string | yes 		| 订单备注   |
+| addr_id 		| string | yes 		| 收货地址   |
 
 ###### 返回值示例
 ```json
