@@ -1,3 +1,45 @@
+## 手机号授权
+
+手机号授权
+
+- 请求方式：**POST**
+- 端点地址：**https://wechat.mlily.com/api/wxapp/user/savePhoneNumber **
+
+###### 请求参数
+
+| 参数名 		| 类型 	 | 是否必选 	| 说明    |
+| ------- 		| ------ | -------      | ------ |
+| encrypted_data	| string | 是 		| encrypted_data    |
+| iv			| string | 是 		| iv		|
+
+
+###### 请求值代码示例
+```javascript
+    wx.request({
+        url: "https://wechat.mlily.com/api/wxapp/user/savePhoneNumber",
+        data: {
+          encrypted_data: e.detail.encryptedData,
+          iv: e.detail.iv
+        },
+        method: 'POST',
+        header: {
+          'Content-Type': "application/x-www-form-urlencoded",
+          'XX-Token': wx.getStorageSync('user_token'),
+          'XX-Device-Type': 'wxapp'
+        },
+        success: function (res) {
+          console.log("asd", res)
+
+        }
+      })
+```
+
+###### 返回值示例
+```json
+{code: 1, msg: "授权成功", data: "13422334455"}
+```
+
+
 ## 登录
 
 登录
